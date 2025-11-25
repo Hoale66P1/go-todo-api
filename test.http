@@ -1,0 +1,39 @@
+### 1. Tạo công việc A (POST)
+POST http://localhost:8080/tasks/
+Content-Type: application/json
+
+{
+  "id": "1",
+  "title": "Fix bug login",
+  "done": false
+}
+
+### 2. Tạo công việc B (POST)
+POST http://localhost:8080/tasks/
+Content-Type: application/json
+
+{
+  "id": "2",
+  "title": "Deploy server",
+  "done": false
+}
+
+### 3. Xem danh sách (GET)
+GET http://localhost:8080/tasks/
+
+### 4. Cập nhật công việc A thành "Done" (PUT)
+# Lưu ý: URL có số 1 ở cuối
+PUT http://localhost:8080/tasks/1
+Content-Type: application/json
+
+{
+  "title": "Fix bug login (Đã xong)",
+  "done": true
+}
+
+### 5. Xóa công việc B (DELETE)
+# Lưu ý: URL có số 2 ở cuối
+DELETE http://localhost:8080/tasks/2
+
+### 6. Kiểm tra lại danh sách (GET)
+GET http://localhost:8080/tasks/
